@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533478076088",
+    "project_id": "library-management-app-a7311",
+    "storage_bucket": "library-management-app-a7311.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533478076088:android:0bbf8f79196cbd29500e4d",
+        "android_client_info": {
+          "package_name": "com.example.library_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVW6gwwOpiBZQyxW-rUHUXa2wztD71cVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
